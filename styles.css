@@ -26,7 +26,7 @@
   --status-valid-bg: rgba(61, 214, 140, 0.12);
 
   --radius: 2px;
-  --header-h: 60px;
+  --header-h: 72px;
   --container-max: 1280px;
 
   --font-display: "Outfit", system-ui, -apple-system, sans-serif;
@@ -170,6 +170,7 @@ button {
   inset-inline: 0;
   z-index: 50;
   height: var(--header-h);
+  padding-top: 6px;
   display: flex;
   align-items: center;
   background-color: rgba(0, 0, 0, 0.84);
@@ -1044,7 +1045,11 @@ dialog::backdrop {
 
 @media (max-width: 679px) {
   :root {
-    --header-h: 58px;
+    --header-h: 64px;
+  }
+
+  .site-header {
+    padding-top: 4px;
   }
 
   .brand-name {
